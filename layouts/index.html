@@ -72,7 +72,7 @@
       </article>
       {{ end }}
     </section>
-    <p class="principles">All six targets share one ABI0 layout model — scalars, struct/slice/string aggregates, fixed-size arrays, and SIMD (SSE, NEON, RVV, LSX, VSX, s390x vector) — differing only in their move tables. Every emitted <code>name+offset(FP)</code> is cross-checked against the Go declaration by <code>go vet</code> and run for real: natively on amd64 and arm64, under qemu-user for riscv64, loong64, ppc64le and s390x (the s390x run exercising the big-endian path).</p>
+    <p class="principles">All six targets share one ABI0 layout model — scalars, struct/slice/string aggregates, fixed-size arrays, and SIMD (SSE, AVX2, AVX-512, NEON, RVV, LSX, VSX, s390x vector) — differing only in their move tables. Every emitted <code>name+offset(FP)</code> is cross-checked against the Go declaration by <code>go vet</code> and run for real: natively on amd64 and arm64, under qemu-user for riscv64, loong64, ppc64le and s390x (the s390x run exercising the big-endian path).</p>
     </div></main>
 
   <footer><div class="wrap"><span>{{ if not (partial "mantra-on.html" $) }}BSD-3-Clause · {{ end }}<a href="https://github.com/go-asmgen">github.com/go-asmgen</a></span></div></footer>
