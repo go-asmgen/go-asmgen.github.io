@@ -13,8 +13,8 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
 [[params.targets]]
   name = "amd64"
   status = "ready"
-  blurb = "Yes, amd64 too — for one uniform builder across every target. SSE float moves, sign/zero-extending sub-word loads. NEON/SSE SIMD via Raw."
-  regs = "AX.. / X0.."
+  blurb = "Yes, amd64 too — for one uniform builder across every target. SSE float moves, sign/zero-extending sub-word loads. Typed AVX2 vector ops (X/Y registers, byte and word lanes, VPSHUFB, VPMADDUBSW) and AVX-512 Z ops."
+  regs = "AX.. / X0.. / Y0.. / Z0.."
 [[params.targets]]
   name = "arm64"
   status = "ready"
